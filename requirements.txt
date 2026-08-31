@@ -1,1 +1,3 @@
 flet
+flake8
+pytest
